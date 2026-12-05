@@ -6,6 +6,7 @@ Technical leader in Washington, DC. Passionate about harnessing AI for developer
 
 DX, agentic development and AI on my [blog](https://danielhirt.dev/blog).
 
+- [The AI Native Organization '27: Software Factories as Code](https://danielhirt.dev/blog/software-factories-as-code/)
 - [It Just Shows Up](https://danielhirt.dev/blog/it-just-shows-up/)
 - [The AI Native Company](https://danielhirt.dev/ai-native-company.html)
 - [Building Sidekick: How I Used AI to Fix Incident Response](https://danielhirt.dev/blog/building-sidekick/)
